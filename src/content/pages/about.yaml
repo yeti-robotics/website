@@ -12,5 +12,19 @@ sections:
       alt: YETI Robotics team members at a community outreach event
     actions: []
 
+  - type: richText
+    heading: Queen City Robotics Alliance
+    markdown: | 
+      QCRA was founded in 2014 by Lia Schwinghammer as an umbrella fundraising
+      entity for FIRST teams and events in Charlotte, North Carolina. After
+      arriving in Charlotte in 2009, Lia found only a handful of elementary
+      FIRST LEGO League teams, no events, and no high school FIRST Robotics
+      Competition teams.
+
+      By bringing coaches and teams together, QCRA established the FIRST Zone
+      and helped grow robotics teams and events in and around Charlotte. Today,
+      QCRA supports teams and events at all four FIRST levels. These teams
+      regularly learn, fundraise, and conduct outreach together.    
+    width: wide
 
 
