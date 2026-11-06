@@ -1,0 +1,30 @@
+# yaml-language-server: $schema=../../../.schemas/page.json
+title: About YETI
+description: Explore how YETI Robotics shares FIRST and creates opportunities to learn about robotics in our community.
+draft: false
+
+sections:
+  - type: hero
+    headline: About YETI Robotics
+    bodyMarkdown: YETI began ten years ago with only 16 students and 7 mentors in Charlotte, North Carolina. YETI won multiple Chairman's awards for their efforts to engage the Charlotte community in STEM. YETI has founded many FIRST Tech Challenge and FIRST Lego League teams to continuously encourage students to join the team. YETI Robotics also co-founded the Queen City Robotics Alliance, a 501(c)3 organization, with BOW 4290,  T-Rex 4935, and Royal Robotics 3701. During the summer of 2019 in partnership with our very own PREPARE a 501(c)3 formed by our Business Co-Captain, we started an FLL team and an FTC team in southern INDIA
+    image:
+      src: ../../assets/site/team.jpg
+      alt: YETI Robotics team members at a community outreach event
+    actions: []
+
+  - type: richText
+    heading: Queen City Robotics Alliance
+    markdown: | 
+      QCRA was founded in 2014 by Lia Schwinghammer as an umbrella fundraising
+      entity for FIRST teams and events in Charlotte, North Carolina. After
+      arriving in Charlotte in 2009, Lia found only a handful of elementary
+      FIRST LEGO League teams, no events, and no high school FIRST Robotics
+      Competition teams.
+
+      By bringing coaches and teams together, QCRA established the FIRST Zone
+      and helped grow robotics teams and events in and around Charlotte. Today,
+      QCRA supports teams and events at all four FIRST levels. These teams
+      regularly learn, fundraise, and conduct outreach together.    
+    width: wide
+
+
