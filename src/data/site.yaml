@@ -12,6 +12,7 @@ nav:
   - { label: Outreach, href: /outreach }
   - { label: Join, href: /join }
   - { label: Technical Binder, href: /technical-binder }
+  - { label: Contact, href: /contact }
 
 socials:
   - { label: Instagram, href: https://www.instagram.com/yetirobotics/, icon: bi:instagram }
@@ -32,7 +33,7 @@ address:
   state: NC
   zip: '28273'
 
-email: team@yetirobotics.org
+email: yetirobotics@gmail.com
 
 # Where the "donate" buttons point.
 paypal: https://www.paypal.com/US/fundraiser/charity/2074489
