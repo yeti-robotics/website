@@ -14,11 +14,19 @@ import { site } from '../../../lib/content';
 
 <ol class="list-decimal pl-6">
   <li class="[&+li]:mt-2">
-    Come to any Tuesday meeting. Nothing to sign up for, nothing to bring.
+    Email <a href={`mailto:${site.email}`}>{site.email}</a> for recruitment updates and help getting started.
   </li>
-  <li class="[&+li]:mt-2">Fill out the FIRST consent form with a parent or guardian.</li>
-  <li class="[&+li]:mt-2">Pick a subteam — mechanical, electrical, programming, or business.</li>
   <li class="[&+li]:mt-2">
-    Email <a href={`mailto:${site.email}`}>{site.email}</a> if you get stuck.
+    Work with the team to join its communication channels and complete the application and required
+    forms.
+  </li>
+  <li class="[&+li]:mt-2">
+    Complete FIRST registration and the required signatures after receiving your invitation.
   </li>
 </ol>
+
+<p class="mt-4">
+  We meet at the FIRST Zone Charlotte, {site.address.street},
+  {site.address.city}, {site.address.state}
+  {site.address.zip}.
+</p>

@@ -1,45 +1,45 @@
 # yaml-language-server: $schema=../../../.schemas/page.json
 title: Join the team
-description: How to join YETI Robotics. No experience needed, and nothing to sign up for before your first meeting.
+description: Learn how high school students can join YETI Robotics, where we meet, and what the season costs and requires.
 draft: false
 
 sections:
   - type: hero
     headline: Come build a robot
-    bodyMarkdown: You do not need experience, tools, or a plan. You need to show up on a Tuesday.
+    bodyMarkdown: High school students work alongside mentors to build and compete with robots, lead outreach, and run the team.
     image:
       src: ../../assets/site/shop.jpg
       alt: Students working at benches in the YETI shop
     actions:
-      # Section ids are derived from headings, so this points at the
-      # "Upcoming" section below. check-links.mjs fails the build if it does not resolve.
-      - { label: See upcoming meetings, href: "#upcoming" }
+      - { label: How to join, href: "#what-joining-looks-like" }
 
   - type: custom
     component: JoinChecklist
     heading: What joining looks like
 
-  # The date is NOT written here. It comes from src/content/events/, so a past
-  # event disappears at the next build instead of misleading visitors.
-  - type: custom
-    component: MeetingSchedule
-    heading: Upcoming
+  # Replace this section with MeetingSchedule after adding the confirmed event record.
+  - type: richText
+    heading: Recruitment night
+    width: narrow
+    markdown: The next recruitment night date is TBD.
 
   - type: richText
-    heading: What the season asks of you
+    heading: 2026–27 meeting schedule and commitment
     width: narrow
     markdown: |
-      Build season runs from early January to the end of February. During those
-      six weeks we meet four evenings a week plus Saturdays.
+      - **Off-season and preseason** — Tuesdays and Thursdays, 6–9 p.m.
+      - **Build and competition seasons** — Tuesdays, Thursdays, and Fridays, 6–9 p.m., and Saturdays, 9 a.m.–9 p.m.
 
-      Outside build season the commitment is one evening a week. Most students
-      also help with at least one outreach program in the fall.
+      Students typically spend 20–30 hours per week during build season. To compete,
+      students must meet the team's attendance requirement of 75% of 390 hours between
+      August 1 and April 30. Outreach expectations are 50 hours per season for rookies
+      and 100 for returning members.
 
-      ## Cost
-
-      Nothing you have to pay. Registration, travel and safety gear come out of
-      the team budget, which is why the sponsor wall matters.
-
-  - type: downloadList
-    heading: Print and share
-    category: recruitment
+  - type: richText
+    heading: 2026–27 costs and fundraising
+    width: narrow
+    markdown: |
+      - **Registration** — $300 before September 10, 2026, and $500 for late registration. The fee is nonrefundable.
+      - **Fundraising to compete** — Students must raise at least $1,750 in sponsorship before February 27, 2027. The team offers fundraising training and mentor support.
+      - **Payment option** — If students do not fundraise, $2,500 is required, including any matching contributions, in three equal payments before February 27, 2027.
+      - **Competition meals** — Families pay for students' food in advance. The team covers one dinner per tournament.
