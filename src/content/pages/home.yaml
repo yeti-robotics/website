@@ -10,7 +10,7 @@ sections:
     headline: YETI is not a myth
     bodyMarkdown: We are **FRC Team 3506**. We build competition robots in Charlotte and run FIRST programs for a few hundred students a year.
     image:
-      src: ../../assets/site/hero.jpg
+      src: ../../assets/site/yeti-robotics-cinematic-shot-hero.jpeg
       alt: The 2024 robot on the field during a qualification match
     actions:
       - { label: Join the team, href: /join }
