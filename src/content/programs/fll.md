@@ -3,7 +3,7 @@ title: 'FIRST LEGO League'
 summary: YETI helps elementary and middle school students learn to design and program LEGO robots through team mentorship.
 image:
   src: ../../assets/outreach/fll.jpg
-  alt: FIRST LEGO League students and mentors together
+  alt: BeeBots team members holding an award
 order: 10
 draft: false
 ---
