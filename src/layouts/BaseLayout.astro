@@ -20,7 +20,6 @@ interface Props {
 
 const { title, description } = Astro.props;
 const fullTitle = title === site.name ? site.name : `${title} · ${site.name}`;
-const canonical = new URL(Astro.url.pathname, site.url);
 const year = new Date().getFullYear();
 
 // Dark mode has no toggle or client JS (prefers-color-scheme only), so the
@@ -28,6 +27,7 @@ const year = new Date().getFullYear();
 // <source>. Astro's <Image> component only handles format fallbacks
 // (avif/webp), not art-directed swaps by media query, so the light and dark
 // variants are rendered by hand through getImage() instead.
+const canonical = new URL(Astro.url.pathname, site.url);
 const preview = await getImage({ src: logo, width: 1200, format: 'png' });
 const headerLogoLight = await getImage({ src: logo, widths: [140, 280], format: 'webp' });
 const headerLogoDark = await getImage({ src: logoDark, widths: [140, 280], format: 'webp' });
