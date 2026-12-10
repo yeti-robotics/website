@@ -48,6 +48,18 @@ export const siteSchema = z.strictObject({
   }),
   email: z.email(),
   paypal: z.url().describe('Where the donate buttons point.'),
+  recruitment: z.discriminatedUnion('open', [
+    z.strictObject({
+      open: z.literal(false),
+      formUrl: z.url({ protocol: /^https$/ }).optional(),
+      flyerUrl: z.url({ protocol: /^https$/ }).optional(),
+    }),
+    z.strictObject({
+      open: z.literal(true),
+      formUrl: z.url({ protocol: /^https$/ }),
+      flyerUrl: z.url({ protocol: /^https$/ }),
+    }),
+  ]),
 });
 
 export type Site = z.infer<typeof siteSchema>;
