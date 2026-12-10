@@ -17,6 +17,8 @@ const link = z.strictObject({
     .describe('An absolute URL, or an internal path starting with "/".'),
 });
 
+const recruitmentFlyer = z.url({ protocol: /^https$/ }).or(z.string().startsWith('/files/'));
+
 const socialIcon = z.string().regex(/^[a-z0-9-]+:[a-z0-9-]+$/);
 
 const social = z.strictObject({
@@ -52,12 +54,12 @@ export const siteSchema = z.strictObject({
     z.strictObject({
       open: z.literal(false),
       formUrl: z.url({ protocol: /^https$/ }).optional(),
-      flyerUrl: z.url({ protocol: /^https$/ }).optional(),
+      flyerUrl: recruitmentFlyer.optional(),
     }),
     z.strictObject({
       open: z.literal(true),
       formUrl: z.url({ protocol: /^https$/ }),
-      flyerUrl: z.url({ protocol: /^https$/ }),
+      flyerUrl: recruitmentFlyer,
     }),
   ]),
 });
