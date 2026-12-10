@@ -17,7 +17,7 @@ const entries = await resolveRobots(robots);
   <div class="wrap max-w-wide">
     <h2>{heading}</h2>
     {bodyMarkdown && <Prose html={md(bodyMarkdown)} />}
-    <div class="mt-6 grid grid-cols-[repeat(auto-fit,minmax(18rem,1fr))] gap-6">
+    <div class="mt-6 grid grid-cols-[repeat(auto-fit,minmax(min(100%,18rem),1fr))] gap-6">
       {entries.map((robot) => <RobotCard robot={robot} />)}
     </div>
   </div>

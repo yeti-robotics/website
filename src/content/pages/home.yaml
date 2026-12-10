@@ -8,10 +8,10 @@ draft: false
 sections:
   - type: hero
     headline: YETI is not a myth
-    bodyMarkdown: We are **FRC Team 3506**. We build competition robots in Charlotte and run FIRST programs for a few hundred students a year.
+    bodyMarkdown: We are **FRC Team 3506**. Charlotte high school students build competition robots with mentors and help younger students get started in FIRST.
     image:
       src: ../../assets/site/yeti-robotics-cinematic-shot-hero.jpeg
-      alt: The 2024 robot on the field during a qualification match
+      alt: YETI Robotics competition robot
     actions:
       - { label: Join the team, href: /join }
       - { label: Sponsor us, href: /sponsors, variant: secondary }
@@ -20,21 +20,13 @@ sections:
     heading: Powered by
     speed: slow
 
-  - type: statBand
-    heading: Since 2010
-    stats:
-      - { value: "14", label: Robots built }
-      - { value: "15", label: Seasons competed }
-      - { value: "40+", label: Sponsors }
-      - { value: "8", label: Outreach programs }
-
   - type: robotShowcase
     heading: Recent robots
-    bodyMarkdown: Fourteen robots since 2010. [See all of them](/robots).
+    bodyMarkdown: Explore designs from our latest competition seasons. [See all of them](/robots).
     robots:
+      - 2026-blizzard
+      - 2025-beluga
       - 2024-kitty
-      - 2022-aurora
-      - 2016-black-ice
 
   - type: cta
     headline: Build with us this season
