@@ -4,13 +4,16 @@ tagline: FIRST Robotics Competition Team 3506 · Charlotte, NC
 description: YETI Robotics is FRC Team 3506 in Charlotte, North Carolina. We build competition robots and run FIRST programs across the city.
 url: https://yetirobotics.org
 
-# The main navigation, in order. `href` must match a real page.
+# Primary links appear in the header and footer. Secondary links are footer-only.
 nav:
-  - { label: Home, href: / }
+  - { label: About, href: /about }
   - { label: Robots, href: /robots }
-  - { label: Sponsors, href: /sponsors }
   - { label: Outreach, href: /outreach }
-  - { label: Join, href: /join }
+  - { label: Support, href: /sponsors }
+  - { label: Contact, href: /contact }
+
+navAction: { label: Join the team, href: /join }
+footerNav:
   - { label: Technical Binder, href: /technical-binder }
 
 socials:

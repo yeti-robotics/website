@@ -6,6 +6,7 @@
  * hardcode them here.
  */
 import { Font, getImage } from 'astro:assets';
+import Button from '../components/ui/Button.astro';
 import { site } from '../lib/content';
 import logo from '../assets/site/logo.png';
 import logoDark from '../assets/site/logo-dark.png';
@@ -19,6 +20,7 @@ interface Props {
 
 const { title, description } = Astro.props;
 const fullTitle = title === site.name ? site.name : `${title} · ${site.name}`;
+const pathname = Astro.url.pathname.replace(/\/$/, '') || '/';
 const year = new Date().getFullYear();
 
 // Dark mode has no toggle or client JS (prefers-color-scheme only), so the
@@ -50,10 +52,8 @@ const footerLogoDark = await getImage({ src: logoDark, widths: [320, 640], forma
   <body>
     <a class="skip-link" href="#main">Skip to content</a>
 
-    <header
-      class="border-border bg-background supports-[backdrop-filter]:bg-background/72 sticky top-0 z-10 border-b supports-[backdrop-filter]:backdrop-blur-md"
-    >
-      <div class="wrap max-w-wide flex flex-wrap items-center justify-between gap-4 py-2">
+    <header class="border-border bg-background border-b">
+      <div class="wrap max-w-wide flex flex-wrap items-center justify-between gap-x-5 gap-y-2 py-3">
         <a class="inline-flex" href="/" aria-label={`${site.name} home`}>
           <picture>
             <source
@@ -74,21 +74,37 @@ const footerLogoDark = await getImage({ src: logoDark, widths: [320, 640], forma
             />
           </picture>
         </a>
-        <nav aria-label="Main">
-          <ul class="m-0 flex list-none flex-wrap gap-6 p-0">
+        <nav
+          aria-label="Main"
+          class="border-border order-last w-full border-t pt-2 md:order-none md:w-auto md:border-0 md:pt-0"
+        >
+          <ul class="m-0 flex list-none flex-wrap gap-x-1 p-0">
             {
-              site.nav.map((item) => (
+              site.nav.map(({ href, label }) => (
                 <li>
-                  <a href={item.href}>{item.label}</a>
+                  <a
+                    href={href}
+                    aria-current={
+                      pathname === href
+                        ? 'page'
+                        : pathname.startsWith(href + '/')
+                          ? 'location'
+                          : undefined
+                    }
+                    class="text-foreground hover:bg-muted aria-[current]:bg-muted flex min-h-11 items-center rounded-md px-2 text-sm font-semibold no-underline aria-[current]:underline sm:px-3"
+                  >
+                    {label}
+                  </a>
                 </li>
               ))
             }
           </ul>
         </nav>
+        <Button {...site.navAction} />
       </div>
     </header>
 
-    <main id="main">
+    <main id="main" tabindex="-1">
       <slot />
     </main>
 
@@ -139,7 +155,7 @@ const footerLogoDark = await getImage({ src: logoDark, widths: [320, 640], forma
           </h2>
           <ul class="m-0 grid list-none gap-2 p-0">
             {
-              site.nav.map((item) => (
+              [...site.nav, site.navAction, ...site.footerNav].map((item) => (
                 <li>
                   <a
                     href={item.href}

@@ -249,7 +249,11 @@ const routableFiles = new Set([
     ),
 ]);
 
-for (const item of site.nav ?? []) {
+for (const item of [
+  ...(site.nav ?? []),
+  ...[site.navAction].filter(Boolean),
+  ...(site.footerNav ?? []),
+]) {
   if (!item.href.startsWith('/')) continue;
   if (!routableFiles.has(item.href)) {
     error(

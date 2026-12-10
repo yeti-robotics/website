@@ -37,6 +37,8 @@ export const siteSchema = z.strictObject({
     .describe(
       'Main navigation, in order. Every href must resolve — scripts/check-links.mjs enforces it.',
     ),
+  navAction: link,
+  footerNav: z.array(link).default([]),
   socials: z.array(social).default([]),
   address: z.strictObject({
     street: z.string().min(1),

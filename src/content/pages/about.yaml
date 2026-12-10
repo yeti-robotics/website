@@ -1,0 +1,36 @@
+# yaml-language-server: $schema=../../../.schemas/page.json
+title: About YETI
+description: Meet the Charlotte students and mentors behind FIRST Robotics Competition Team 3506.
+draft: false
+
+sections:
+  - type: hero
+    headline: Meet YETI Robotics
+    bodyMarkdown: We are **FIRST Robotics Competition Team 3506**, a student robotics team in Charlotte, North Carolina. We build competition robots and help more students get hands-on experience in STEM.
+    image:
+      src: ../../assets/site/team.jpg
+      alt: YETI Robotics team members together
+    actions:
+      - { label: Explore our robots, href: /robots }
+      - { label: See our outreach, href: /outreach, variant: secondary }
+
+  - type: richText
+    heading: Our story
+    width: narrow
+    markdown: |
+      YETI formed in 2010 and entered its first competition season in 2011. Our students and mentors work together on robot design, fabrication, programming, and the business of running a team. We also mentor younger teams and introduce students to engineering through outreach in Charlotte.
+
+      ## Queen City Robotics Alliance
+
+      YETI helped found the [Queen City Robotics Alliance](https://www.queencityrobotics.org/), a nonprofit that supports local FIRST teams and events. Through the alliance, teams in the Charlotte area share resources and work together to give more students access to robotics.
+
+      ## FIRST programs
+
+      In [FIRST Robotics Competition](https://www.firstinspires.org/robotics/frc), high school students build robots to compete in a new game each season. YETI also supports younger teams through [FIRST Tech Challenge](/outreach/ftc) and [FIRST LEGO League](/outreach/fll).
+
+  - type: cta
+    headline: Get involved with YETI
+    tone: accent
+    actions:
+      - { label: Learn how to join, href: /join }
+      - { label: Contact us, href: /contact, variant: secondary }
