@@ -1,0 +1,27 @@
+title: Blizzard Technical Binder
+description: How YETI Robotics prototyped, wired, and programmed its 2026 Rebuilt robot.
+source: https://www.chiefdelphi.com/t/frc-3506-yeti-robotics-2026-build-thread/511666
+sections:
+  - id: mechanical
+    title: Mechanical
+    body: The team tested flywheel compression and tracked speed loss when firing multiple pieces of fuel. A heavier flywheel reduced the speed drop between shots. Before the Cabarrus event, the team replaced Blizzard’s gear-rack intake with a belt-driven horizontal elevator.
+    media:
+      file: alpha-cad.png
+      alt: Alpha prototype CAD render with the intake extended
+      caption: Early Alpha prototype with the intake deployed. Blizzard’s competition intake changed after testing.
+  - id: electrical
+    title: Electrical
+    body: The electrical team worked with CAD and programming to plan camera locations, wire paths, and sensor placement on the Alpha prototype. The team also standardized its CAN connections around two-pin Molex SL connectors during the build season.
+    media:
+      file: kitbot-wiring.jpg
+      alt: Electrical components and wiring installed on KitBot’s chassis
+      caption: The wired practice KitBot, which students assembled while developing the competition robot.
+  - id: software
+    title: Software
+    body: On Alpha, programmers tested auto-aiming that held a fixed distance to the hub. At Cabarrus, Blizzard used mirrored left and right autonomous routines that traveled through the trench to collect fuel before returning to shoot.
+  - id: yeti-tech
+    title: YETI Tech
+    body: YETI’s web development subteam built scouting tools to track teams’ performance and record autonomous paths. The public scouting site makes match data available to other teams.
+    link:
+      href: https://scout.yetirobotics.org/
+      label: Explore YETI scouting data
