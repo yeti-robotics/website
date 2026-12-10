@@ -1,11 +1,17 @@
 ---
-title: RISE with YETI
-summary: An afterschool YETI program that is providing opportunities to schools who lack the resources for proper STEM programs. The goal of this program is to provide an affordable gateway to STEM for young students in 206 Title 1 schools. 
+title: 'RISE with YETI'
+summary: YETI brings hands-on after-school STEM lessons to students at Title I schools.
 image:
-  src: ../../assets/site/team.jpg
-  alt: Placeholder photo of the YETI team
+  src: ../../assets/outreach/rise.png
+  alt: YETI members presenting an activity to a classroom
 order: 40
 draft: false
 ---
 
-placeholder page summary
+## What students do
+
+YETI started RISE in 2023. Students explore robotics, business, and sustainability through an original curriculum and a game called Go Away Garbage.
+
+## Bring RISE to your school
+
+[Email YETI Robotics](mailto:yetirobotics@gmail.com) with your school, grade levels, and the best way to reach you.

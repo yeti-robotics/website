@@ -1,17 +1,17 @@
 ---
-title: Advocacy
-summary: YETI Robotics advocates for STEM education on the national, state, and local levels via attending conferences and meeting with representatives and senators.
+title: 'Advocacy'
+summary: YETI students talk with elected officials about expanding access to STEM education.
 image:
-  src: ../../assets/site/team.jpg
-  alt: Placeholder photo of the YETI team
+  src: ../../assets/outreach/advocacy.jpg
+  alt: YETI members outside the U.S. Capitol
 order: 60
 draft: false
 ---
 
-placeholder page summary
+## National Advocacy Conference
 
-## placeholder event
+In 2023, YETI students attended the National Advocacy Conference in Washington, D.C. They learned how legislation moves through Congress and met with lawmakers to discuss support for STEM education.
 
-placeholder event summary
+YETI has also worked with the Student Association for STEM Advocacy on advocacy in North Carolina.
 
-![Placeholder photo of the YETI team](../../assets/site/team.jpg)
+[Explore the Student Association for STEM Advocacy](https://mysasa.org/).

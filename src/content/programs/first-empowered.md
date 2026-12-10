@@ -1,17 +1,15 @@
 ---
 title: '#FIRSTEmpowered'
-summary: Inspire others to explore their own journeys in STEM, robotics, and business education, through featuring others’ \#FIRSTEmpowered stories. 
+summary: YETI shares stories from students and teams about what they have learned through FIRST.
 image:
-  src: ../../assets/site/team.jpg
-  alt: Placeholder photo of the YETI team
+  src: ../../assets/outreach/first-empowered.jpg
+  alt: Students standing together with a FIRSTEmpowered banner
 order: 50
 draft: false
 ---
 
-placeholder page summary
+## From event flags to a social campaign
 
-## Get involved
+The campaign began at local competitions, where YETI invited participants to share what FIRST helped them become. It grew into an online project featuring stories about robotics, STEM education, and business.
 
-placeholder description
-
-## #FIRSTEmpowered Stories
+[Find the campaign on Instagram](https://www.instagram.com/firstempowered/).

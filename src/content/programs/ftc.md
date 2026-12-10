@@ -1,17 +1,15 @@
 ---
-title: FTC
-summary: Currently, YETI has started, sponsored, and mentored 8 FTC teams. We are so proud of each and every one of these future innovators and are very grateful to have the opportunity to guide them throughout their FIRST journeys!    
+title: 'FIRST Tech Challenge'
+summary: YETI helps students get started with FIRST Tech Challenge through mentorship and team support.
 image:
-  src: ../../assets/site/team.jpg
-  alt: Placeholder photo of the YETI team
+  src: ../../assets/outreach/ftc.jpg
+  alt: Circuit Breakers competing with their robot at a FIRST Tech Challenge event
 order: 20
 draft: false
 ---
 
-placeholder page summary
+## Teams we have supported
 
-## Team name
+YETI helped start and mentor Circuit Breakers (21829), Robo Ravens (23890), Crazy Circuits (23889), and Waffle Warriors (23892). The team also supported SHARK BOT Robotics (27136) and Electro Eagles (27138).
 
-placeholder team description
-
-![Placeholder photo of the YETI team](../../assets/site/team.jpg)
+[Explore FIRST Tech Challenge](https://www.firstinspires.org/robotics/ftc).
