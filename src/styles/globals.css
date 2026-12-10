@@ -51,7 +51,7 @@
    * shadcn has no "primary but darker" slot; --ring happens to carry the same
    * value but means something else, and overloading it would be a lie.
    */
-  --primary-strong: oklch(0.591 0.098 233); /* #2589b8 */
+  --primary-strong: oklch(0.5 0.098 233);
 
   /* The donate-button gold. It is genuinely this site's second brand colour. */
   --secondary: oklch(0.868 0.157 88); /* #ffd044 */
@@ -291,7 +291,12 @@
   }
 
   a {
-    @apply text-primary;
+    @apply text-primary-strong;
+  }
+
+  :where(a, button, input, select, textarea, summary):focus-visible {
+    outline: 3px solid var(--ring);
+    outline-offset: 3px;
   }
 
   img {
