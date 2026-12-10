@@ -38,7 +38,7 @@ sections:
 
   - type: cta
     headline: Build with us this season
-    bodyMarkdown: No experience needed. Come to recruitment night and drive last year's robot.
+    bodyMarkdown: Find out how to join YETI Robotics and what to expect during the season.
     tone: accent
     actions:
       - { label: Join the team, href: /join }
