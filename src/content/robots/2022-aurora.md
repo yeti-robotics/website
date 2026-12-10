@@ -3,14 +3,7 @@ name: Aurora
 year: 2022
 game: Rapid React
 season: competition
-summary: "Our most successful competition season. Aurora went 35-14-0 in official play and finished 8th in North Carolina, on a turreted shooter that could adjust trajectory in almost any direction."
-# PHOTO NEEDED. Every other robot's photo was ported from the old Wix site,
-# but that site had no picture of Aurora anywhere — only a team photo. This is
-# a placeholder. If you have a photo of the 2022 competition robot, drop it in
-# src/assets/robots/2022/aurora.jpg and rewrite the alt text below.
-hero:
-  src: ../../assets/robots/2022/aurora.jpg
-  alt: "Placeholder image for Aurora, the 2022 robot"
+summary: "Aurora went 35-14-0 in official play and finished 8th in North Carolina, on a turreted shooter that could adjust trajectory in almost any direction."
 gallery: []
 awards: []
 record:

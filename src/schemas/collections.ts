@@ -59,9 +59,9 @@ export const robots = (ctx: SchemaContext) =>
       .describe(
         'Two sentences at most, shown on robot cards. Plain text — no markdown, no headings.',
       ),
-    hero: imageRef(ctx.image).describe(
-      'The main photo, used on cards and at the top of the robot page.',
-    ),
+    hero: imageRef(ctx.image)
+      .optional()
+      .describe('The main photo, used on cards and at the top of the robot page.'),
     gallery: z
       .array(galleryImage(ctx.image))
       .max(12)

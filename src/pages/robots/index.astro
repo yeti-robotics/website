@@ -14,10 +14,11 @@ const robots = await robotsByYear();
   <div class="wrap max-w-wide py-12">
     <h1>Robots</h1>
     <p class="text-muted-foreground">
-      {robots.length} robots, newest first. Each one is a file in <code>src/content/robots/</code>.
+      Explore the robots YETI students built for FIRST Robotics Competition, from our first season
+      to today.
     </p>
-    <div class="mt-8 grid grid-cols-[repeat(auto-fit,minmax(18rem,1fr))] gap-6">
-      {robots.map((robot) => <RobotCard robot={robot} />)}
+    <div class="mt-8 grid grid-cols-[repeat(auto-fit,minmax(min(100%,18rem),1fr))] gap-6">
+      {robots.map((robot) => <RobotCard robot={robot} headingLevel="h2" />)}
     </div>
   </div>
 </BaseLayout>

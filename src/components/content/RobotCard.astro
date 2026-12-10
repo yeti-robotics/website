@@ -9,10 +9,11 @@ import type { CollectionEntry } from 'astro:content';
 import Picture from '../ui/Picture.astro';
 
 interface Props {
+  headingLevel?: 'h2' | 'h3';
   robot: CollectionEntry<'robots'>;
 }
 
-const { robot } = Astro.props;
+const { robot, headingLevel: Heading = 'h3' } = Astro.props;
 const { name, year, game, season, summary, hero, awards } = robot.data;
 ---
 
@@ -21,19 +22,23 @@ const { name, year, game, season, summary, hero, awards } = robot.data;
   href={`/robots/${robot.id}`}
 >
   <article
-    class="border-border bg-card hover:border-primary flex flex-col overflow-hidden rounded-lg border transition-[translate,box-shadow,border-color] duration-[180ms] hover:-translate-y-1 hover:shadow-[0_12px_30px_rgb(31_41_51/12%)] motion-reduce:transition-none motion-reduce:hover:translate-y-0 dark:hover:shadow-[0_12px_30px_rgb(0_0_0/45%)]"
+    class="border-border bg-card hover:border-primary flex w-full flex-col overflow-hidden rounded-lg border transition-[translate,box-shadow,border-color] duration-[180ms] hover:-translate-y-1 hover:shadow-[0_12px_30px_rgb(31_41_51/12%)] motion-reduce:transition-none motion-reduce:hover:translate-y-0 dark:hover:shadow-[0_12px_30px_rgb(0_0_0/45%)]"
   >
-    <Picture
-      image={hero}
-      widths={[400, 800]}
-      sizes="(min-width: 60rem) 30rem, 100vw"
-      class="aspect-video w-full object-cover"
-    />
+    {
+      hero && (
+        <Picture
+          image={hero}
+          widths={[400, 800]}
+          sizes="(min-width: 60rem) 30rem, 100vw"
+          class="aspect-video w-full object-cover"
+        />
+      )
+    }
     <div class="flex flex-1 flex-col gap-6 p-6">
-      <h3 class="m-0 text-xl">
+      <Heading class="m-0 text-xl">
         <span class="text-primary-strong mr-2">{year}</span>
         {name}
-      </h3>
+      </Heading>
       <p class="text-muted-foreground m-0 flex flex-wrap items-center gap-2 text-sm">
         {game}
         {

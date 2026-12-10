@@ -1,6 +1,7 @@
 ---
-import type { CollectionEntry } from 'astro:content';
+import { render, type CollectionEntry } from 'astro:content';
 import BaseLayout from '../../layouts/BaseLayout.astro';
+import Prose from '../../components/ui/Prose.astro';
 import Picture from '../../components/ui/Picture.astro';
 import { robotsByYear } from '../../lib/content';
 
@@ -18,14 +19,41 @@ export async function getStaticPaths() {
 }
 
 const { robot } = Astro.props;
-const { name, year, game, summary, hero, awards, record, gallery } = robot.data;
+const { name, year, game, summary, hero, awards, record, gallery, buildThread } = robot.data;
+const { Content } = await render(robot);
 ---
 
 <BaseLayout title={`${year} ${name}`} description={summary}>
   <article class="wrap max-w-wide py-12">
-    <p>{year} * {game}</p>
+    <a href="/robots">All robots</a>
+    <p class="text-primary-strong mt-6 mb-2 font-semibold">{year} · {game}</p>
     <h1>{name}</h1>
-    <p>{summary}</p>
+    <p class="text-muted-foreground max-w-narrow text-lg">{summary}</p>
+    {
+      hero && (
+        <Picture
+          image={hero}
+          loading="eager"
+          widths={[600, 1000, 1600]}
+          sizes="(min-width: 60rem) 60rem, 100vw"
+          class="my-8 max-h-[34rem] w-auto rounded-lg object-contain"
+        />
+      )
+    }
+    {
+      robot.body && (
+        <Prose class="my-8">
+          <Content />
+        </Prose>
+      )
+    }
+    {
+      buildThread && (
+        <p>
+          <a href={buildThread}>Read the build thread on Chief Delphi</a>
+        </p>
+      )
+    }
     {
       awards.length > 0 && (
         <section class="awards">
@@ -33,7 +61,7 @@ const { name, year, game, summary, hero, awards, record, gallery } = robot.data;
           <ul>
             {awards.map((award) => (
               <li>
-                <strong>{award.name}</strong>
+                <strong>{award.name}</strong> · {award.event}
               </li>
             ))}
           </ul>
@@ -73,11 +101,5 @@ const { name, year, game, summary, hero, awards, record, gallery } = robot.data;
         </section>
       )
     }
-    <Picture
-      image={hero}
-      loading="eager"
-      widths={[600, 1000, 1600]}
-      sizes="(min-width: 60rem) 60rem 100vw"
-    />
   </article>
 </BaseLayout>

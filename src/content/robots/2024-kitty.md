@@ -15,6 +15,3 @@ draft: false
 ---
 
 Kitty is our robot for the 2024 FRC game, Crescendo presented by Haas.
-
-Additional information coming soon. If you were on the 2024 team and can fill
-this in, edit `src/content/robots/2024-kitty.md` — see CONTRIBUTING.md.

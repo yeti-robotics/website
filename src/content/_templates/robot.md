@@ -18,6 +18,7 @@ season: competition
 # Two sentences at most. Shown on cards. Plain text — no markdown.
 summary: One or two sentences about what this robot did well and what made it different.
 
+# Optional. Leave out the hero until you have a verified photo.
 # Photos go in src/assets/robots/<year>/ — NEVER in public/.
 # alt describes what is in the photo, for screen readers.
 hero:
