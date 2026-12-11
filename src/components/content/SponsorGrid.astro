@@ -32,13 +32,18 @@ const groups = await sponsorsByTier(tiers);
           style={`--logo-width: ${group.tier.logoWidth}px`}
         >
           {group.sponsors.map((sponsor) => (
-            <li class="max-w-[var(--logo-width)] dark:rounded-lg dark:bg-white dark:p-2">
-              <a href={sponsor.data.url} rel="noopener noreferrer" target="_blank">
+            <li class="w-full max-w-[var(--logo-width)]">
+              <a
+                class="grid min-h-16 place-items-center rounded-md bg-white p-2"
+                href={sponsor.data.url}
+                rel="noopener noreferrer"
+                target="_blank"
+              >
                 <Picture
                   image={sponsor.data.logo}
                   widths={[group.tier.logoWidth, group.tier.logoWidth * 2]}
                   sizes={`${group.tier.logoWidth}px`}
-                  class="block h-auto w-full"
+                  class="block max-h-36 w-full object-contain"
                 />
               </a>
               {showBlurbs && sponsor.data.blurb && (
