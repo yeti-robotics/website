@@ -1,17 +1,15 @@
 ---
-title: Community
-summary: YETI consistently host events to engage and give back to our community. We recognize how much the community has given us and to foster an environment of paying it forward, we provide a myriad of avenues for members to truly make a difference.
+title: 'Community'
+summary: YETI students organize service projects with nonprofits and schools in the Charlotte area.
 image:
-  src: ../../assets/site/team.jpg
-  alt: Placeholder photo of the YETI team
+  src: ../../assets/outreach/community.jpg
+  alt: A YETI member packing food for a community drive
 order: 80
 draft: false
 ---
 
-placeholder page summary
+## Local service projects
 
-## Event name
+YETI has assembled supplies for young people served by [The Relatives](https://therelatives.org/), prepared sandwiches for [Roof Above](https://www.roofabove.org/), and collected school supplies for Whitewater Middle School and Ukrainian refugee families.
 
-placeholder event summary
-
-![Placeholder photo of the YETI team](../../assets/site/team.jpg)
+YETI has also contributed to EYERIS, an initiative that develops resources for starting FIRST teams in communities with limited access to robotics.

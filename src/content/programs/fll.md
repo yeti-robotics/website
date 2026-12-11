@@ -1,17 +1,15 @@
 ---
-title: FIRST LEGO League
-summary: We mentor four elementary and middle school FLL teams across Charlotte, meeting weekly from September through the December qualifier.
+title: 'FIRST LEGO League'
+summary: YETI helps elementary and middle school students learn to design and program LEGO robots through team mentorship.
 image:
-  src: ../../assets/site/team.jpg
-  alt: Placeholder photo of the YETI team
+  src: ../../assets/outreach/fll.jpg
+  alt: BeeBots team members holding an award
 order: 10
 draft: false
 ---
 
-placeholder page summary
+## Teams we have supported
 
-## Team name
+YETI helped start and mentor Team BeeBots (53699), an all-girls team that began in the 2022–23 season, and Team Robotin (56937). Students have also worked with Radioactive Eagles (60851), Cool Commanders (60853), and Yeti Dragons (60854).
 
-placeholder team description
-
-![Placeholder photo of the YETI team](../../assets/site/team.jpg)
+[Explore FIRST LEGO League and its age groups](https://www.firstinspires.org/robotics/fll).

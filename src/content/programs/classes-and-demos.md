@@ -1,23 +1,15 @@
 ---
-title: Classes and Demos
-summary: We are able to reach individuals and engage them with the FIRST message by hosting classes and demos for individuals across our community, whether it be for elementary schoolers or senior adults.
+title: 'Classes and Demos'
+summary: YETI introduces people of all ages to robotics through hands-on classes and live demonstrations.
 image:
-  src: ../../assets/site/team.jpg
-  alt: Placeholder photo of the YETI team
+  src: ../../assets/outreach/classes-and-demos.jpg
+  alt: YETI presenting a robot demonstration
 order: 70
 draft: false
 ---
 
-placeholder page summary
+## Hands-on learning
 
-## Demos
+YETI has worked with Queen City Robotics Alliance on camps that introduce students to drones and LEGO robotics. The team has also led Girl Scout robotics badge workshops, where participants practice robot design, programming, and teamwork.
 
-placeholder demo summary
-
-![Placeholder photo of the YETI team](../../assets/site/team.jpg)
-
-## Classes/Camps
-
-placeholder class summary
-
-![Placeholder photo of the YETI team](../../assets/site/team.jpg)
+[Email YETI Robotics](mailto:yetirobotics@gmail.com) to discuss a class or demonstration.
