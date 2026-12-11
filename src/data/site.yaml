@@ -37,3 +37,8 @@ email: yetirobotics@gmail.com
 
 # Where the "donate" buttons point.
 paypal: https://www.paypal.com/US/fundraiser/charity/2074489
+
+# To open recruitment, set open to true and add the current public form and flyer URLs.
+recruitment:
+  open: false
+  flyerUrl: /files/recruitment-flyer.pdf
