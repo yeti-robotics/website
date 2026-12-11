@@ -1,16 +1,19 @@
-# Old-URL map. Populated during migration off Wix — deliberately empty for now.
-#
-# When the site goes live, every URL the Wix site served needs a line here, or
-# links from Google, printed material and Instagram bios break. The Wix robot
-# pages were /2011 through /2022 plus /copy-of-2022, and those are exactly the
-# kind of URL somebody has bookmarked.
-#
-# Format: <old path> <new path> <status>
-# 301 is permanent. Use it unless you have a reason not to.
-#
-# Examples for when migration starts:
-#   /2024              /robots  301
-#   /copy-of-2022      /robots  301
-#   /outreach/fll      /programs/fll  301
-#
-# Per-robot pages do not exist yet — /robots is the whole list for now.
+# Legacy Wix URLs. Keep destinations aligned with the static routes.
+/2011 /robots/2011-wampa 301
+/2012 /robots/2012-chompa 301
+/2013 /robots/2013-momo 301
+/2014 /robots/2014-fluffy 301
+/2015 /robots/2015-frostbyte 301
+/2016 /robots/2016-black-ice 301
+/2017 /robots/2017-permafrost 301
+/2018 /robots/2018-avalanche 301
+/2019 /robots/2019-polaris 301
+/2020 /robots/2020-whiteout 301
+/2021 /robots/2021-subzero 301
+/2022 /robots/2022-aurora 301
+/copy-of-2022 /robots/2022-borealis 301
+/old-join-us /join 301
+/rise-with-yeti /outreach/rise-with-yeti 301
+/outreach/firstempowered /outreach/first-empowered 301
+/advocacy /outreach/advocacy 301
+/community /outreach/community 301
