@@ -60,11 +60,7 @@ const duration = `${(sponsors.length * SECONDS_PER_LOGO[speed]).toFixed(1)}s`;
 
 <section class="py-12" id={slug(heading)}>
   <div class="wrap max-w-wide">
-    {
-      heading && (
-        <h2 class="text-muted-foreground text-base tracking-[0.06em] uppercase">{heading}</h2>
-      )
-    }
+    {heading && <h2 class="text-muted-foreground text-sm tracking-widest uppercase">{heading}</h2>}
     {sponsors.length === 0 && <p class="text-muted-foreground">No sponsors to show yet.</p>}
   </div>
 

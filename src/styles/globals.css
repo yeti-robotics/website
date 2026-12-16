@@ -261,12 +261,13 @@
   h2,
   h3,
   h4 {
-    @apply mb-4 font-sans;
+    @apply mb-4 font-sans font-semibold tracking-tight;
     line-height: 1.15;
     text-wrap: balance;
   }
 
   h1 {
+    @apply font-bold;
     font-size: var(--text-3xl);
   }
   h2 {
