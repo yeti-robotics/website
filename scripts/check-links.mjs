@@ -84,6 +84,23 @@ for (const file of html) {
   }
 }
 
+const redirects = join(DIST, '_redirects');
+if (existsSync(redirects)) {
+  for (const line of readFileSync(redirects, 'utf8').split(/\r?\n/)) {
+    const [source, target] = line.trim().split(/\s+/);
+    if (!source || source.startsWith('#') || !target?.startsWith('/') || target.startsWith('//'))
+      continue;
+    if (target.includes(':') || target.includes('*')) continue;
+    if (!served.has(target)) {
+      broken.push({
+        page: '/_redirects',
+        link: target,
+        fix: `The redirect from ${source} needs a destination served by the site.`,
+      });
+    }
+  }
+}
+
 const bytes = all.reduce((sum, f) => sum + statSync(f).size, 0);
 
 if (broken.length > 0) {

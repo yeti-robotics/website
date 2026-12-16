@@ -16,15 +16,27 @@ import { site } from '../../lib/content';
   description="The companies and families who fund YETI Robotics, and how to join them."
 >
   <div class="wrap max-w-wide py-12">
-    <h1>Sponsors</h1>
-    <p class="max-w-narrow text-muted-foreground">
-      Every robot on this site exists because of the people below. Registration, parts, travel and
-      safety gear all come from this list.
+    <h1>Support YETI Robotics</h1>
+    <p class="max-w-narrow text-muted-foreground text-lg">
+      Help Charlotte students build competition robots and bring hands-on STEM programs to their
+      community.
     </p>
-    <SponsorGrid showBlurbs={true} />
-    <div class="mt-12 flex flex-wrap gap-4">
-      <Button label="Support the team" href={site.paypal} />
-      <Button label="Email us" href={`mailto:${site.email}`} variant="secondary" />
+    <div class="my-10 grid gap-4 sm:grid-cols-2">
+      <section class="border-border bg-card rounded-xl border p-6">
+        <h2 class="text-2xl">Become a sponsor</h2>
+        <p>Ask about sponsorship, in-kind support, and how your organization can get involved.</p>
+        <Button
+          label="Email about sponsorship"
+          href={`mailto:${site.email}?subject=YETI%20Robotics%20sponsorship`}
+        />
+      </section>
+      <section class="border-border bg-card rounded-xl border p-6">
+        <h2 class="text-2xl">Make a donation</h2>
+        <p>Give through Queen City Robotics Alliance to support our team’s work.</p>
+        <Button label="Donate through QCRA" href={site.paypal} variant="secondary" />
+      </section>
     </div>
+    <h2>Our sponsors</h2>
+    <SponsorGrid showBlurbs={true} />
   </div>
 </BaseLayout>

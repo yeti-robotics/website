@@ -8,6 +8,7 @@
 import { Font, getImage } from 'astro:assets';
 import { site } from '../lib/content';
 import logo from '../assets/site/logo.png';
+import favicon from '../assets/site/logo.svg?url';
 import logoDark from '../assets/site/logo-dark.png';
 import '../styles/globals.css';
 import { Icon } from 'astro-icon/components';
@@ -26,6 +27,8 @@ const year = new Date().getFullYear();
 // <source>. Astro's <Image> component only handles format fallbacks
 // (avif/webp), not art-directed swaps by media query, so the light and dark
 // variants are rendered by hand through getImage() instead.
+const canonical = new URL(Astro.url.pathname, site.url);
+const preview = await getImage({ src: logo, width: 1200, format: 'png' });
 const headerLogoLight = await getImage({ src: logo, widths: [140, 280], format: 'webp' });
 const headerLogoDark = await getImage({ src: logoDark, widths: [140, 280], format: 'webp' });
 const footerLogoLight = await getImage({ src: logo, widths: [320, 640], format: 'webp' });
@@ -37,11 +40,15 @@ const footerLogoDark = await getImage({ src: logoDark, widths: [320, 640], forma
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <link rel="icon" type="image/png" href="/yetilogo.png" />
+    <link rel="icon" type="image/svg+xml" href={favicon} />
+    <link rel="canonical" href={canonical.href} />
+    <meta property="og:url" content={canonical.href} />
     <title>{fullTitle}</title>
     <meta name="description" content={description} />
     <meta property="og:title" content={fullTitle} />
     <meta property="og:description" content={description} />
+    <meta property="og:image" content={new URL(preview.src, site.url).href} />
+    <meta property="og:image:alt" content={site.name} />
     <meta property="og:type" content="website" />
     <meta name="generator" content={Astro.generator} />
     <Font cssVariable="--font-libre-franklin" preload />

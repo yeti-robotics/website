@@ -292,7 +292,12 @@
   }
 
   a {
-    @apply text-primary;
+    @apply text-primary-strong;
+  }
+
+  :where(a, button, input, select, textarea, summary):focus-visible {
+    outline: 3px solid var(--ring);
+    outline-offset: 3px;
   }
 
   img {

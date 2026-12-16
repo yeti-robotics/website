@@ -37,8 +37,8 @@ sections:
       - 2016-black-ice
 
   - type: cta
-    headline: Build with us this season
-    bodyMarkdown: No experience needed. Come to recruitment night and drive last year's robot.
+    headline: Build with YETI
+    bodyMarkdown: Learn what students do on the team and when recruitment is open.
     tone: accent
     actions:
       - { label: Join the team, href: /join }
